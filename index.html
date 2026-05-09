@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sadad</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- ======================================================
+     HEADER
+     ====================================================== -->
+    <header class="header">
+      <div class="container">
+        <!-- Logo -->
+        <div class="logo">
+          <img src="assets/Color Logo.svg" alt="Sadad Logo" />
+        </div>
+
+        <!-- Overlay for mobile menu -->
+        <div class="nav-overlay" id="nav-overlay"></div>
+
+        <!-- Navigation -->
+        <nav class="navbar" id="nav-menu" aria-label="Main navigation">
+          <ul class="nav-links">
+            <li>
+              <div class="dropdown">
+                <button class="dropbtn" type="button" aria-expanded="false">
+                  Merchant Services ▾
+                </button>
+                <div class="dropdown-content">
+                  <a href="#">Online Payments</a>
+                  <a href="#">POS Payment</a>
+                  <a href="#">POS Solutions</a>
+                  <a href="#">Tools</a>
+                </div>
+              </div>
+            </li>
+            <li><a href="#">Individual Services</a></li>
+            <li><a href="#">Why SADAD?</a></li>
+            <li>
+              <div class="dropdown">
+                <button class="dropbtn" type="button" aria-expanded="false">
+                  Resources ▾
+                </button>
+                <div class="dropdown-content">
+                  <a href="#">Pricing</a>
+                  <a href="#">Support</a>
+                  <a href="#">Developer</a>
+                  <a href="#">Blog</a>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Nav Icons (desktop) -->
+        <div class="nav-icons">
+          <button type="button">
+            <img src="assets/user.png" alt="" width="16" height="16" />
+            Sign In
+          </button>
+          <button type="button">Shop</button>
+          <button class="get-started" type="button">Get Started</button>
+        </div>
+
+        <!-- Hamburger (mobile) -->
+        <button
+          class="hamburger"
+          id="hamburger"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ======================================================
+     MAIN HERO IMAGE
+     ====================================================== -->
+    <section class="main-hero reveal">
+      <img src="assets/Group 15586@2x.jpg" alt="Sadad Hero" />
+    </section>
+
+    <!-- ======================================================
+     PAYMENT TITLE BANNER
+     ====================================================== -->
+    <section class="payment-banner reveal">
+      <div class="payment-title-wrap">
+        <span class="outline" aria-hidden="true">PAYMENT</span>
+        <h1>PAYMENT</h1>
+        <span class="outline" aria-hidden="true">PAYMENT</span>
+      </div>
+      <p class="payment-subtitle">The Next Generation Payments Platform</p>
+    </section>
+
+    <!-- ======================================================
+     PAYMENT GATEWAY
+     ====================================================== -->
+    <section>
+      <div class="content-block reveal">
+        <div class="content-block__text">
+          <h6>Payment Gateway</h6>
+          <h1>Reduce Time spent chasing down with Sadad Payment Gateway</h1>
+          <p>
+            Ensure your business stays modern with fast and easy payment options
+            by including SADAD's best-in-class integrated payment solution to
+            accept online payments.
+          </p>
+          <button class="btn-outline">Read more</button>
+        </div>
+        <div class="content-block__img">
+          <img src="assets/Group 21790@2x.png" alt="Payment Gateway" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+     PAYMENT LINK
+     ====================================================== -->
+    <section>
+      <div class="content-block reverse reveal">
+        <div class="content-block__text">
+          <h6>Payment Link</h6>
+          <h1>Create And Send in seconds from anytime, anywhere.</h1>
+          <p>
+            Generate a payment link with a fixed amount and description in a
+            couple of clicks through your SADAD dashboard.
+          </p>
+          <button class="btn-outline">Read more</button>
+        </div>
+        <div class="content-block__img">
+          <img src="assets/Group 21791.png" alt="Payment Link" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+     SADAD INVOICE
+     ====================================================== -->
+    <section>
+      <div class="content-block reveal">
+        <div class="content-block__text">
+          <h6>Sadad Invoice</h6>
+          <h1>
+            Save time and get paid faster without an online presence using SADAD
+            Invoice.
+          </h1>
+          <p>
+            Say goodbye to collection calls, late checks, and other cash-flow
+            complications with SADAD's invoice payment solution.
+          </p>
+          <button class="btn-outline">Read more</button>
+        </div>
+        <div class="content-block__img">
+          <img src="assets/Group 21792@2x.png" alt="Sadad Invoice" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+     ECOMMERCE
+     ====================================================== -->
+    <section class="ecommerce-section reveal">
+      <div class="ecommerce-inner">
+        <div class="img-col">
+          <img
+            src="assets/92b9e2ad5093a240d9c05b82051f8f20@2x.png"
+            alt="Ecommerce Store"
+          />
+        </div>
+        <div class="text-col">
+          <h6
+            style="
+              color: var(--brand);
+              font-weight: 700;
+              font-size: 1rem;
+              text-transform: uppercase;
+              letter-spacing: 1px;
+              margin-bottom: 0.75rem;
+            "
+          >
+            Ecommerce
+          </h6>
+          <h1
+            style="
+              font-size: clamp(1.5rem, 3vw, 2.2rem);
+              font-weight: 800;
+              margin-bottom: 1rem;
+            "
+          >
+            Feature-rich online store with an integrated payment gateway
+          </h1>
+          <p
+            style="
+              font-size: 1rem;
+              color: var(--text-muted);
+              margin-bottom: 1.5rem;
+              line-height: 1.7;
+            "
+          >
+            Start, manage, and launch your business right away with
+            <strong>SADAD's free online smart store</strong>.
+          </p>
+          <button class="btn-outline">Read more</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+     POS TERMINAL
+     ====================================================== -->
+    <section class="pos-terminal-section reveal">
+      <p class="pos-subtitle">Point of sale terminal</p>
+      <h2 class="pos-title">Hardware for selling anywhere.</h2>
+      <div class="pos-terminal-inner">
+        <div class="text-col">
+          <p class="pos-description">
+            We design and build our hardware in-house, so it all works
+            seamlessly.
+          </p>
+          <a href="#" class="store-link"
+            ><strong>View our online store &gt;</strong></a
+          >
+        </div>
+        <div class="img-col">
+          <img src="assets/Group 13909@2x.png" alt="POS Terminal" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+     PRODUCT CARDS
+     ====================================================== -->
+    <section class="cards-section">
+      <div class="cards-grid-3 reveal">
+        <div class="product-card">
+          <img src="assets/Group 14019@2x.jpg" alt="Sadad Smart" />
+          <p class="card-name">Sadad Smart</p>
+          <p class="card-desc">
+            No compromise in accuracy while using Sadad's Smart
+          </p>
+          <button>More &gt;</button>
+        </div>
+        <div class="product-card reveal reveal-delay-1">
+          <img src="assets/Mask Group 9@2x.jpg" alt="Sadad Lite" />
+          <p class="card-name">Sadad Lite</p>
+          <p class="card-desc">Big in feature, small in size</p>
+          <button>More &gt;</button>
+        </div>
+        <div class="product-card reveal reveal-delay-2">
+          <img src="assets/Group 15617@2x.jpg" alt="Sadad Go" />
+          <p class="card-name">Sadad Go</p>
+          <p class="card-desc">Easy to carry, easy to use</p>
+          <button>More &gt;</button>
+        </div>
+      </div>
+      <div class="cards-grid-2 reveal">
+        <div class="product-card">
+          <img src="assets/Group 14015@2x.png" alt="Sadad PRO" />
+          <p class="card-name">Sadad PRO</p>
+          <p class="card-desc">
+            Tap, Dip and Swipe to accept the faster and most secure ways to pay.
+          </p>
+          <button>More &gt;</button>
+        </div>
+        <div class="product-card reveal reveal-delay-1">
+          <img src="assets/Mask Group 7@2x.jpg" alt="Sadad Tab" />
+          <p class="card-name">Sadad Tab</p>
+          <p class="card-desc">All-in-one professional terminal</p>
+          <button>More &gt;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+     DARK HERO — POS CTA
+     ====================================================== -->
+    <section class="hero-dark reveal">
+      <div class="hero-dark__content">
+        <h1>SADAD's latest optimized all-in-one POS solutions</h1>
+        <p>
+          Support all popular cards in Qatar, enable you to make transactions
+          easily and securely.
+        </p>
+        <a href="#" class="cta-link">Sadad Point of Sale &rarr;</a>
+      </div>
+      <div class="hero-dark__image">
+        <img src="assets/Group 15619@2x.png" alt="Hand Holding POS Device" />
+      </div>
+    </section>
+
+    <!-- ======================================================
+     POS RESTAURANT
+     ====================================================== -->
+    <section class="pos-restaurant reveal">
+      <div class="pos-restaurant__inner">
+        <div class="pos-restaurant__img">
+          <img
+            src="assets/3148b7aa46ea52d5c977bada2a24987d@2x.png"
+            alt="Restaurant"
+          />
+        </div>
+        <div class="pos-restaurant__content">
+          <h6>Point of Sale Restaurant</h6>
+          <h1>Grow your kitchen with Sadad Solutions.</h1>
+          <p>
+            Manage all your payments and reservations on your restaurant easily
+            with Sadad All-in-One POS.
+          </p>
+          <a href="#" class="restaurant-btn">More about POS Restaurant &gt;</a>
+          <div class="pos-preview">
+            <img src="assets/Group 21793@2x.png" alt="POS Preview" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+     KDS BANNER
+     ====================================================== -->
+    <section class="kds-banner reveal">
+      <img src="assets/Group 21794@2x.png" alt="KDS System" />
+      <div class="kds-overlay">
+        <h1>
+          Manage, Track, and Accept Payments easily and directly in your point
+          of sale and Sadad KDS.
+        </h1>
+        <button class="btn-white">Read More</button>
+      </div>
+    </section>
+
+    <!-- ======================================================
+     MORE TOOLS
+     ====================================================== -->
+    <section class="tools-section">
+      <p class="section-subtitle">More tools</p>
+      <h2 class="section-title reveal">Sadad is more than a payment system</h2>
+      <p class="section-desc reveal reveal-delay-1">
+        We take care of everything from marketing and payments to secure
+        transactions and shipping.
+      </p>
+
+      <div class="tools-grid">
+        <div class="tool-card reveal">
+          <div class="tool-icon">
+            <img src="assets/Group 13999@2x.png" alt="Invoice" />
+          </div>
+          <h3>Invoice Payment</h3>
+          <p>
+            Save time and get you paid faster without having an online presence.
+          </p>
+          <a href="#">More &gt;</a>
+        </div>
+        <div class="tool-card reveal reveal-delay-1">
+          <div class="tool-icon">
+            <img src="assets/Group 14000@2x.png" alt="Store" />
+          </div>
+          <h3>Online Store</h3>
+          <p>
+            Build your custom online website that helps you reach more
+            customers.
+          </p>
+          <a href="#">More &gt;</a>
+        </div>
+        <div class="tool-card reveal reveal-delay-2">
+          <div class="tool-icon">
+            <img src="assets/Group 14001@2x.png" alt="Checkout" />
+          </div>
+          <h3>Online Checkout</h3>
+          <p>Accept payments with fast and easy online checkout.</p>
+          <a href="#">More &gt;</a>
+        </div>
+        <div class="tool-card reveal reveal-delay-3">
+          <div class="tool-icon">
+            <img src="assets/Group 14002@2x.png" alt="Payroll" />
+          </div>
+          <h3>Payroll</h3>
+          <p>Pay your team easily in one place.</p>
+          <a href="#">More &gt;</a>
+        </div>
+        <div class="tool-card reveal">
+          <div class="tool-icon">
+            <img src="assets/Group 14003@2x.png" alt="Marketing" />
+          </div>
+          <h3>Marketing</h3>
+          <p>With Sadad Marketing, make your brand shine.</p>
+          <a href="#">More &gt;</a>
+        </div>
+        <div class="tool-card reveal reveal-delay-1">
+          <div class="tool-icon">
+            <img src="assets/Group 14004@2x.png" alt="Dashboard" />
+          </div>
+          <h3>Dashboard</h3>
+          <p>Full reporting on how well you are doing.</p>
+          <a href="#">More &gt;</a>
+        </div>
+        <div class="tool-card reveal reveal-delay-2">
+          <div class="tool-icon">
+            <img src="assets/Group 14005@2x.png" alt="Photo Studio" />
+          </div>
+          <h3>Photo Studio</h3>
+          <p>Professional photography to help you sell.</p>
+          <a href="#">More &gt;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+     WHY SADAD
+     ====================================================== -->
+    <section class="why-sadad">
+      <div class="why-sadad__inner">
+        <div class="why-sadad__img reveal">
+          <img src="assets/Group 14063@2x.png" alt="Why Sadad" />
+        </div>
+        <div class="why-sadad__content reveal reveal-delay-1">
+          <h1><strong>Why Sadad?</strong></h1>
+          <h4>Manage everything you need in one place.</h4>
+          <ul class="why-list">
+            <li>
+              <img src="assets/Component 49 – 13.svg" alt="✔" /><span
+                >Technical Support all the time 24/7</span
+              >
+            </li>
+            <li>
+              <img src="assets/Component 49 – 13.svg" alt="✔" /><span
+                >Trusted Payments</span
+              >
+            </li>
+            <li>
+              <img src="assets/Component 49 – 13.svg" alt="✔" /><span
+                >Quick Registrations</span
+              >
+            </li>
+            <li>
+              <img src="assets/Component 49 – 13.svg" alt="✔" /><span
+                >Dashboard and Full Monitoring on how well you are doing</span
+              >
+            </li>
+            <li>
+              <img src="assets/Component 49 – 13.svg" alt="✔" /><span
+                >Fast Settlement</span
+              >
+            </li>
+            <li>
+              <img src="assets/Component 49 – 13.svg" alt="✔" /><span
+                >Integrated Payments</span
+              >
+            </li>
+          </ul>
+          <button class="btn-accent">Know more</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+     REGISTER CTA
+     ====================================================== -->
+    <section class="register-cta reveal">
+      <div class="register-cta__img">
+        <img
+          src="assets/blake-wisz-tE6th1h6Bfk-unsplash@2x.jpg"
+          alt="Join Sadad"
+        />
+      </div>
+      <div class="register-cta__text">
+        <h3>What Are You Waiting For?</h3>
+        <p>Join now the thousands of businesses using Sadad!</p>
+        <button class="btn-register">Register Now</button>
+      </div>
+    </section>
+
+    <!-- ======================================================
+     FOOTER
+     ====================================================== -->
+    <footer class="footer">
+      <div class="footer-links">
+        <div>
+          <h4>Online Payments</h4>
+          <ul>
+            <li>Sadad Invoice</li>
+            <li>Sadad Payment Gateway</li>
+            <li>Sadad Tarweej</li>
+          </ul>
+        </div>
+        <div>
+          <h4>POS Payment</h4>
+          <ul>
+            <li>Sadad Tab</li>
+            <li>Sadad Pro</li>
+            <li>Sadad Lite</li>
+            <li>Sadad Smart</li>
+            <li>Sadad Go</li>
+          </ul>
+        </div>
+        <div>
+          <h4>POS Solutions</h4>
+          <ul>
+            <li>Retails</li>
+            <li>Restaurants and Cafes</li>
+          </ul>
+        </div>
+        <div>
+          <h4>More Tools</h4>
+          <ul>
+            <li>Sadad Store</li>
+            <li>Sadad Appointments</li>
+            <li>Sadad Photography</li>
+            <li>Developers</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Why Sadad?</h4>
+          <ul>
+            <li>Sadad Features</li>
+            <li>Certificates</li>
+            <li>Security</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li>Pricing</li>
+            <li>Support</li>
+            <li>Developers</li>
+            <li>Contact Sales</li>
+            <li>Blogs</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Individual Services</h4>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom__left">
+          <div class="social-icons">
+            <a href="#"
+              ><img src="assets/btn--face__rounded.svg" alt="Facebook"
+            /></a>
+            <a href="#"
+              ><img src="assets/btn-twi__rounded.svg" alt="Twitter"
+            /></a>
+            <a href="#"
+              ><img src="assets/btn-twi__rounded (1).svg" alt="Instagram"
+            /></a>
+            <a href="#"
+              ><img src="assets/btn--yt__rounded.svg" alt="YouTube"
+            /></a>
+          </div>
+          <div class="trust-logos">
+            <img src="assets/Mask Group 34.jpg" alt="McAfee" />
+            <img src="assets/Mask Group 33.jpg" alt="Secure" />
+            <img src="assets/Mask Group 32.jpg" alt="ISO" />
+            <img src="assets/Mask Group 31.jpg" alt="PCI" />
+          </div>
+          <p class="footer-copy">
+            SADAD | Copyright &copy; 2021 | All Rights Reserved
+          </p>
+        </div>
+
+        <div class="footer-bottom__right">
+          <div class="payment-logos">
+            <img src="assets/Image 6.jpg" alt="Naps" />
+            <img src="assets/Image 7.jpg" alt="Visa" />
+            <img src="assets/Image 8.jpg" alt="Mastercard" />
+            <img src="assets/Image 9.jpg" alt="Amex" />
+          </div>
+          <div class="payment-logos">
+            <img src="assets/Image 10.jpg" alt="Payment 1" />
+            <img src="assets/Image 11.jpg" alt="Payment 2" />
+            <img src="assets/Image 12.jpg" alt="Payment 3" />
+            <img src="assets/Image 13.jpg" alt="Payment 4" />
+          </div>
+          <div class="app-logos">
+            <img src="assets/Image 18.jpg" alt="App Store" />
+            <img src="assets/Image 19.jpg" alt="Google Play" />
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
